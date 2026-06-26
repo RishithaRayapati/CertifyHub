@@ -1,0 +1,397 @@
+{
+  "users": [
+    {
+      "id": "u-student",
+      "name": "Rishitha Rayapati",
+      "email": "rishitharayapati40@gmail.com",
+      "isAdmin": false,
+      "passwordHash": "3f534f537f1f2b9b4be400f64f8bceb82f6340a42d5c847d6ee34d506a948209bf5ae497472bdd0a8fc420751230f293f695525d8800cca61d745940af255c49:de244afb233a41c7fd47aa7cd5efe3da",
+      "progress": {
+        "completedTopics": {
+          "dsa": [
+            "dsa-1",
+            "dsa-2"
+          ],
+          "web-dev": [
+            "web-1"
+          ]
+        },
+        "savedCourses": [
+          "c1",
+          "c4"
+        ],
+        "streakCount": 3,
+        "lastActiveDate": "2026-06-26",
+        "recentlyVisited": [
+          "c1",
+          "c2"
+        ],
+        "activityLogs": [
+          {
+            "id": "log-dd48a2f36fa1269c",
+            "action": "User Logged In",
+            "details": "Logged into the student platform",
+            "timestamp": "2026-06-26T15:43:37.719Z"
+          },
+          {
+            "id": "log-init-1",
+            "action": "Saved Course",
+            "details": "Added 'Google Data Analytics Professional Certificate' to bookmarks",
+            "timestamp": "2026-06-26T07:28:15.531Z"
+          },
+          {
+            "id": "log-init-2",
+            "action": "Completed Topic",
+            "details": "Marked as complete: 'Asymptotic Notation (Big-O)' under Data Structures & Algorithms Roadmap",
+            "timestamp": "2026-06-25T11:28:15.531Z"
+          },
+          {
+            "id": "log-init-3",
+            "action": "Completed Topic",
+            "details": "Marked as complete: 'HTML/CSS Basics' under Web Development Roadmap",
+            "timestamp": "2026-06-24T11:28:15.531Z"
+          },
+          {
+            "id": "log-init-4",
+            "action": "Account Registration",
+            "details": "Account registered successfully for Rishitha Rayapati.",
+            "timestamp": "2026-06-23T11:28:15.531Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u-admin",
+      "name": "CertifyHub Admin",
+      "email": "admin@certifyhub.com",
+      "isAdmin": true,
+      "passwordHash": "8670eef0f8af0d6ee3c378fee343320517c2203ffd06fd28e108a6e4bd076f24f297fd0bb9d75a5ee5530c4a1485164896f648f10fba4cb0925c323e31e44adf:80ee1c73bf0f23912af3b17ed42f48e8",
+      "progress": {
+        "completedTopics": {},
+        "savedCourses": [],
+        "streakCount": 1,
+        "lastActiveDate": "2026-06-26",
+        "recentlyVisited": [],
+        "activityLogs": []
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Google Data Analytics Professional Certificate",
+      "platform": "Coursera",
+      "platformLogo": "https://img.icons8.com/color/48/coursera.png",
+      "category": "ai-ml",
+      "level": "Beginner",
+      "duration": "120 Hours",
+      "description": "Gain in-demand skills that can lead to an entry-level job. Learn data cleaning, problem-solving, critical thinking, data ethics, and data visualization.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Data Science",
+        "Python",
+        "SQL",
+        "Google"
+      ],
+      "createdAt": "2026-06-26T11:26:58.259Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c2",
+      "title": "Google Cloud Computing Foundations",
+      "platform": "Google",
+      "platformLogo": "https://img.icons8.com/color/48/google-logo.png",
+      "category": "cloud",
+      "level": "Beginner",
+      "duration": "40 Hours",
+      "description": "Learn Google Cloud infrastructure, compute services, security, network systems, database management, and serverless hosting options.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://cloud.google.com/training",
+      "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Cloud Computing",
+        "Google",
+        "DevOps"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c3",
+      "title": "Microsoft Azure Fundamentals (AZ-900)",
+      "platform": "Microsoft Learn",
+      "platformLogo": "https://img.icons8.com/color/48/microsoft.png",
+      "category": "cloud",
+      "level": "Beginner",
+      "duration": "15 Hours",
+      "description": "Prepare for Azure fundamentals exam. Learn basic concepts of cloud computing, Azure core services, security, governance, and SLA rules.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+      "thumbnail": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Cloud Computing",
+        "Microsoft",
+        "SQL"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c4",
+      "title": "AWS Cloud Practitioner Essentials",
+      "platform": "AWS Skill Builder",
+      "platformLogo": "https://img.icons8.com/color/48/amazon.png",
+      "category": "cloud",
+      "level": "Beginner",
+      "duration": "6 Hours",
+      "description": "A detailed overview of cloud concepts, AWS services, security, architecture, pricing, and support. Highly recommended for cloud beginners.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/",
+      "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Cloud Computing",
+        "AWS"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c5",
+      "title": "Oracle Cloud Infrastructure Foundations Associate",
+      "platform": "Oracle University",
+      "platformLogo": "https://img.icons8.com/color/48/oracle.png",
+      "category": "cloud",
+      "level": "Beginner",
+      "duration": "12 Hours",
+      "description": "Learn the foundational concepts of Cloud Infrastructure such as networking, computing, security, and storage on Oracle Cloud platform with free certification exam.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://education.oracle.com/oracle-cloud-infrastructure-foundations-associate/",
+      "thumbnail": "https://images.unsplash.com/photo-1484417894907-623942c8ea29?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Cloud Computing",
+        "Oracle"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c6",
+      "title": "IBM Cybersecurity Analyst Professional Certificate",
+      "platform": "IBM SkillsBuild",
+      "platformLogo": "https://img.icons8.com/color/48/ibm.png",
+      "category": "cyber",
+      "level": "Intermediate",
+      "duration": "90 Hours",
+      "description": "Develop technical expertise in threat intelligence, incident response, network scanning, compliance, system vulnerabilities, and penetration testing.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://skillsbuild.org/",
+      "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Cyber Security",
+        "IBM",
+        "Network"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c7",
+      "title": "Introduction to Cybersecurity by Cisco",
+      "platform": "Cisco Skills for All",
+      "platformLogo": "https://img.icons8.com/color/48/cisco.png",
+      "category": "cyber",
+      "level": "Beginner",
+      "duration": "15 Hours",
+      "description": "Learn the basics of computer security, exploring ways to secure network infrastructure, protect online privacy, and defend digital transactions.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://skillsforall.com/course/introduction-to-cybersecurity",
+      "thumbnail": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Cyber Security",
+        "Cisco"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c8",
+      "title": "Google Android Basics in Kotlin",
+      "platform": "Google",
+      "platformLogo": "https://img.icons8.com/color/48/google-logo.png",
+      "category": "web-dev",
+      "level": "Beginner",
+      "duration": "35 Hours",
+      "description": "Build simple Android apps in Kotlin. Design screen layouts, connect button clicks, store structured data, and display list items.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://developer.android.com/courses/android-basics-kotlin/course",
+      "thumbnail": "https://images.unsplash.com/photo-1610433572201-110753c6cff9?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Android Development",
+        "Google",
+        "Kotlin"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c9",
+      "title": "Foundational C# with freeCodeCamp",
+      "platform": "freeCodeCamp",
+      "platformLogo": "https://img.icons8.com/ios-filled/50/000000/freecodecamp.png",
+      "category": "prog-langs",
+      "level": "Beginner",
+      "duration": "35 Hours",
+      "description": "A completely free C# certification path created in collaboration with Microsoft. Gain deep insights into writing C# syntax, loops, and objects.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/",
+      "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "C++",
+        "Microsoft",
+        "freeCodeCamp"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c10",
+      "title": "Scientific Computing with Python",
+      "platform": "freeCodeCamp",
+      "platformLogo": "https://img.icons8.com/ios-filled/50/000000/freecodecamp.png",
+      "category": "prog-langs",
+      "level": "Beginner",
+      "duration": "300 Hours",
+      "description": "Learn Python fundamentals, data structures, algorithms, network operations, web scraping, object-oriented concepts, and complete 5 projects.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+      "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Python",
+        "DSA",
+        "freeCodeCamp"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c11",
+      "title": "Intro to Machine Learning by Kaggle",
+      "platform": "Kaggle Learn",
+      "platformLogo": "https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/000000/external-kaggle-an-online-community-of-data-scientists-and-machine-learning-practitioners-logo-color-tal-revivo.png",
+      "category": "ai-ml",
+      "level": "Beginner",
+      "duration": "3 Hours",
+      "description": "Learn the core ideas of machine learning. Implement your first random forest, decision trees, and model optimization metrics in Python.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Machine Learning",
+        "Python",
+        "Data Science",
+        "AI"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c12",
+      "title": "NPTEL Programming in Java",
+      "platform": "NPTEL",
+      "platformLogo": "https://img.icons8.com/color/48/university.png",
+      "category": "prog-langs",
+      "level": "Intermediate",
+      "duration": "40 Hours",
+      "description": "A comprehensive college-level course covering OOP concepts, exception handling, multithreading, Applets, swing UI, database connectivity in Java.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://nptel.ac.in/",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Java",
+        "SQL",
+        "DSA"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c13",
+      "title": "SQL (Basic) Skills Certification",
+      "platform": "HackerRank",
+      "platformLogo": "https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/000000/external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo.png",
+      "category": "prog-langs",
+      "level": "Beginner",
+      "duration": "2 Hours",
+      "description": "Pass the standardized HackerRank SQL test. Covers database queries, joins, aggregates, subqueries, and table grouping logic.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.hackerrank.com/certificates/sql-basic",
+      "thumbnail": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "SQL",
+        "HackerRank"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c14",
+      "title": "Responsive Web Design Certification",
+      "platform": "freeCodeCamp",
+      "platformLogo": "https://img.icons8.com/ios-filled/50/000000/freecodecamp.png",
+      "category": "web-dev",
+      "level": "Beginner",
+      "duration": "300 Hours",
+      "description": "Learn the languages that developers use to build web pages: HTML (Hypertext Markup Language) and CSS (Cascading Style Sheets). Build projects from scratch.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "JavaScript",
+        "React",
+        "freeCodeCamp"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    },
+    {
+      "id": "c15",
+      "title": "Coursera Frontend Developer Capstone",
+      "platform": "Coursera",
+      "platformLogo": "https://img.icons8.com/color/48/coursera.png",
+      "category": "web-dev",
+      "level": "Advanced",
+      "duration": "25 Hours",
+      "description": "Synthesize HTML, CSS, JavaScript, React, and UX best practices to build a professional, responsive portfolio website with custom assets.",
+      "certificateAvailable": true,
+      "officialCourseURL": "https://www.coursera.org/learn/meta-front-end-developer-capstone",
+      "thumbnail": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Node.js"
+      ],
+      "createdAt": "2026-06-26T11:26:58.261Z",
+      "updatedAt": "2026-06-26T11:26:58.261Z"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "disc-1",
+      "courseId": "c1",
+      "userName": "Amit Patel",
+      "userEmail": "student@certifyhub.com",
+      "message": "Excellent, highly comprehensive overview of Pandas and basic data clean-ups. Highly recommended!",
+      "createdAt": "2026-06-24T11:28:15.532Z"
+    },
+    {
+      "id": "disc-2",
+      "courseId": "c1",
+      "userName": "Jane Miller",
+      "userEmail": "student2@certifyhub.com",
+      "message": "Is it completely free? Yes, you can audit the course and learn everything without the paid certificate!",
+      "createdAt": "2026-06-25T11:28:15.532Z"
+    }
+  ]
+}

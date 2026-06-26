@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CertifyHub",
+  "description": "A modern platform for discovering free engineering and college certification courses with interactive roadmaps, progress tracking, and AI tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
